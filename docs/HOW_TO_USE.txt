@@ -1,0 +1,5 @@
+MantOS WiFi Vault - How to Use
+
+1. Run MantOS - WiFi Vault.exe as Administrator.
+2. The tool queries Windows netsh wlan profiles.
+3. Saved WiFi names and keys print cleanly in the console.
