@@ -6,6 +6,8 @@
 
 A lightweight pure-Python Windows CLI utility that queries native `netsh wlan` profiles to list saved Wi-Fi networks and reveal stored passphrases locally without third-party packages.
 
+![MantOS WiFi Vault Preview](screenshots/preview.png)
+
 
 ---
 
@@ -51,7 +53,9 @@ MantOS WiFi Vault/
 ├── docs/
 │   ├── HOW_TO_USE.txt
 │   └── LICENSE.txt
-└── MantOS - WiFi Vault Setup.exe      # Signed Windows installer
+├── MantOS - WiFi Vault Setup.exe      # Signed Windows installer
+└── screenshots/
+    └── preview.png
 ```
 
 ---
